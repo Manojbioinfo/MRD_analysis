@@ -1,0 +1,13 @@
+case_id,assay,marker,timepoint,day_from_baseline,mrd_percent,note
+AML_MRD_SYN_01,MFC,synthetic_leukemia_associated_phenotype,Baseline,0,28.0,synthetic_baseline
+AML_MRD_SYN_01,MFC,synthetic_leukemia_associated_phenotype,Post_induction,35,0.18,synthetic_measurement
+AML_MRD_SYN_01,MFC,synthetic_leukemia_associated_phenotype,Post_consolidation,100,0.02,synthetic_measurement
+AML_MRD_SYN_01,MFC,synthetic_leukemia_associated_phenotype,Follow_up,190,0.005,synthetic_measurement
+AML_MRD_SYN_02,RT_qPCR,NPM1_synthetic_target,Baseline,0,42.0,synthetic_baseline
+AML_MRD_SYN_02,RT_qPCR,NPM1_synthetic_target,Post_induction,35,1.5,synthetic_measurement
+AML_MRD_SYN_02,RT_qPCR,NPM1_synthetic_target,Post_consolidation,100,0.08,synthetic_measurement
+AML_MRD_SYN_02,RT_qPCR,NPM1_synthetic_target,Follow_up,190,0.03,synthetic_measurement
+AML_MRD_SYN_03,MFC,synthetic_leukemia_associated_phenotype,Baseline,0,35.0,synthetic_baseline
+AML_MRD_SYN_03,MFC,synthetic_leukemia_associated_phenotype,Post_induction,35,4.5,synthetic_measurement
+AML_MRD_SYN_03,MFC,synthetic_leukemia_associated_phenotype,Post_consolidation,100,1.2,synthetic_measurement
+AML_MRD_SYN_03,MFC,synthetic_leukemia_associated_phenotype,Follow_up,190,0.9,synthetic_measurement
